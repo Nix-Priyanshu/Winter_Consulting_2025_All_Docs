@@ -2,7 +2,7 @@
 
 **Winter Consulting '2025 Capstone Project — Case 1**  
 **Consulting & Analytics Club, IIT Guwahati**  
-**Author:** Priyanshu Semwal
+**Author:** nix-priyanshu
 
 ---
 
